@@ -1,0 +1,16 @@
+@font-face{font-family:"Climate Crisis";src:url("assets/climate-crisis.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:"Zen Kurenaido";src:url("assets/zen-kurenaido.ttf") format("truetype");font-style:normal;font-weight:400;font-display:swap}
+:root{--heading-font:"Climate Crisis",Arial,sans-serif;--quote-font:"Zen Kurenaido",Arial,sans-serif}
+h1,h2,h3,h4,h5,h6,.solitaire-intro h1,.footer-title,.feature-gallery figcaption strong,.solitaire-card-caption strong,.unfound summary{font-family:var(--heading-font);font-weight:400;font-variation-settings:"YEAR" 1979;font-synthesis:none;overflow-wrap:anywhere}
+.hero-copy h1{font-size:clamp(36px,3.6vw,64px);line-height:1.15}
+.solitaire-intro h1{line-height:1.15}
+.solitaire-intro .lead,.quote,.quote-body blockquote p{font-family:var(--quote-font);font-weight:400;font-synthesis:none}
+.solitaire-intro .lead{line-height:1.25;font-size:clamp(16px,1.4vw,22px)}
+.quote-body blockquote p{line-height:1.25}
+.quote-body blockquote span{white-space:normal}
+.quote-with-marks{padding-top:8px;padding-bottom:8px}
+@media(max-width:760px){.hero-copy h1{font-size:clamp(30px,4.6vw,44px)}}
+@media(max-width:560px){.hero-copy h1{font-size:clamp(34px,9vw,48px)}.solitaire-intro .lead{font-size:18px}.quote-body blockquote p{font-size:clamp(18px,4.7vw,24px)}}
+
+/* A little more air between heading letters. */
+h1,h2,h3,h4,h5,h6,.solitaire-intro h1,.person h2,.person h3,.solitaire-toolbar h2,.footer-title,.feature-gallery figcaption strong,.solitaire-card-caption strong,.unfound summary{letter-spacing:.01em}
